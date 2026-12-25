@@ -15,4 +15,4 @@ Computer Science graduate (B.Eng., Vistula University, Warsaw) focused on **data
 
 **Languages:** Turkish (native) · English (B2)
 
-📍 Kraków / Warsaw, Poland · [LinkedIn](https://www.linkedin.com/in/efesezer/) · efesezer.fb@gmail.com
+📍 Warsaw, Poland (open to relocation) · [LinkedIn](https://www.linkedin.com/in/efesezer/) · efesezer.fb@gmail.com
