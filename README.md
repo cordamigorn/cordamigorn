@@ -9,7 +9,7 @@ Computer Science graduate (B.Eng., Vistula University, Warsaw) focused on **data
 
 **Tools:** PostgreSQL · SQL · Excel · Power BI · Python · Docker · Git
 
-**Certificates:** [SQL (Basic), HackerRank](https://www.hackerrank.com/certificates/254e77bcc819))) · [MS Excel (Top 10%), TestDome](https://www.testdome.com/certificates/3c2132dc938d4736a2e3c6f0e439c500)))
+**Certificates:** [SQL (Basic), HackerRank](https://www.hackerrank.com/certificates/254e77bcc819) · [MS Excel (Top 10%), TestDome](https://www.testdome.com/certificates/3c2132dc938d4736a2e3c6f0e439c500)
 
 **Currently learning:** pandas · Power Query
 
